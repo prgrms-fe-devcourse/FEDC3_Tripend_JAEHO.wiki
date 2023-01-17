@@ -1,4 +1,4 @@
-## [Tripend(트라이픈)] 여행 친구 만들기 커뮤니티 👫
+
 ![image](https://user-images.githubusercontent.com/33304871/212851642-c1fd8b9d-4f95-441c-80c2-6893e3a9d788.png)
 
 ***
