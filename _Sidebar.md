@@ -31,6 +31,6 @@
 <ul>
   <li><a href="https://github.com/prgrms-fe-devcourse/FEDC3_Tripend_JAEHO/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">1️⃣ 1주차</a></li>
   <li><a href="https://github.com/prgrms-fe-devcourse/FEDC3_Tripend_JAEHO/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">2️⃣ 2주차</a></li>
-  <li><a href="#">✨ 중간 회고</a></li>
+  <li><a href="https://github.com/prgrms-fe-devcourse/FEDC3_Tripend_JAEHO/wiki/%EC%A4%91%EA%B0%84-%ED%9A%8C%EA%B3%A0">✨ 중간 회고</a></li>
   <li><a href="#">🌟 최종 회고</a></li>
 </ul>
