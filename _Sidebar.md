@@ -1,8 +1,8 @@
 <h1>👫 <a href="https://github.com/prgrms-fe-devcourse/FEDC3_Tripend_JAEHO/wiki">Tripend</a> 👫</h1>
 <h2>😎 재호팀</h2>
 <ul>
-  <li><a href="#">🤗 우리팀 소개</a></li>
-  <li><a href="#">🎯 우리팀 스크럼 규칙</a></li>
+  <li><a href="#">🤗 재호팀 소개</a></li>
+  <li><a href="https://github.com/prgrms-fe-devcourse/FEDC3_Tripend_JAEHO/wiki/%EC%9E%AC%ED%98%B8%ED%8C%80-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B7%9C%EC%B9%99">🎯 재호팀 스크럼 규칙</a></li>
 </ul>
 <h2>프로젝트</h2>
 <p>Tripend 기획 과정 살펴보기</p>
