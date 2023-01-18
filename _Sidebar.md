@@ -15,7 +15,7 @@
 </ul>
 <h2>개발 일지</h2>
 <ul>
-  <li><a href="#">👑 코딩 컨벤션</a></li>
+  <li><a href="https://github.com/prgrms-fe-devcourse/FEDC3_Tripend_JAEHO/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">👑 코딩 컨벤션</a></li>
   <li><a href="#">🏹 git flow</a></li>
   <li><a href="#">🏁 git rebase</a></li>
   <li><a href="#">📡 배포</a></li>
