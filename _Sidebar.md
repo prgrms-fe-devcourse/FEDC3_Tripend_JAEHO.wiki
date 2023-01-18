@@ -1,4 +1,4 @@
-<h1>👫 <a href="#">Tripend</a> 👫</h1>
+<h1>👫 <a href="https://github.com/prgrms-fe-devcourse/FEDC3_Tripend_JAEHO/wiki">Tripend</a> 👫</h1>
 <h2>😎 재호팀</h2>
 <ul>
   <li><a href="#">🤗 우리팀 소개</a></li>
