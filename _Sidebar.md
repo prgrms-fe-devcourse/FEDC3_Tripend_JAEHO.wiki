@@ -1,0 +1,37 @@
+<h1>👫 <a href="#">Tripend</a> 👫</h1>
+<h2>😎 재호팀</h2>
+<ul>
+  <li><a href="#">🤗 우리팀 소개</a></li>
+  <li><a href="#">🎯 우리팀 스크럼 규칙</a></li>
+</ul>
+<h2>프로젝트</h2>
+<p>Tripend 기획 과정 살펴보기</p>
+<ul>  
+  <li><a href="#">🎁 프로젝트 소개</a></li>
+  <li><a href="#">🚀 기술 스택</a></li>
+  <li><a href="https://www.figma.com/file/FDG9BkL5JrzdXxfnBQTcpi/%EC%9E%AC%ED%98%B8%ED%8C%80-%ED%94%BC%EA%B7%B8%EC%9E%BC?node-id=0%3A1">🪄 FigJam - 기획 브레인스토밍</a></li>
+  <li><a href="https://www.figma.com/file/dKBHWSq5IfoN2MIgb6av9L?node-id=0:1">🎨 Figma - 디자인 시안</a></li>
+  <li><a href="https://docs.google.com/spreadsheets/d/1zY3U4WDCTKJvDJVJdDvLEAlL3mkHr-E2lo4x9gvQbkA/edit?usp=drivesdk">📘 유저 스토리</a></li>
+</ul>
+<h2>개발 일지</h2>
+<ul>
+  <li><a href="#">👑 코딩 컨벤션</a></li>
+  <li><a href="#">🏹 git flow</a></li>
+  <li><a href="#">🏁 git rebase</a></li>
+  <li><a href="#">📡 배포</a></li>
+  <li><a href="#">📂 폴더 구조</a></li>
+</ul>
+<h2>스크럼 회의록</h2>
+<ul>
+  <li><a href="#">1️⃣ 1주차</a></li>
+  <li><a href="#">2️⃣ 2주차</a></li>
+  <li><a href="#">3️⃣ 3주차</a></li>
+</ul>
+<h2>회고</h2>
+<ul>
+  <li><a href="#">1️⃣ 1주차</a></li>
+  <li><a href="#">2️⃣ 2주차</a></li>
+  <li><a href="#">3️⃣ 3주차</a></li>
+  <li><a href="#">✨ 중간 회고</a></li>
+  <li><a href="#">🌟 최종 회고</a></li>
+</ul>
