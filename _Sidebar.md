@@ -8,7 +8,7 @@
 <p>Tripend 기획 과정 살펴보기</p>
 <ul>  
   <li><a href="#">🎁 프로젝트 소개</a></li>
-  <li><a href="#">🚀 기술 스택</a></li>
+  <li><a href="https://github.com/prgrms-fe-devcourse/FEDC3_Tripend_JAEHO/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">🚀 기술 스택</a></li>
   <li><a href="https://www.figma.com/file/FDG9BkL5JrzdXxfnBQTcpi/%EC%9E%AC%ED%98%B8%ED%8C%80-%ED%94%BC%EA%B7%B8%EC%9E%BC?node-id=0%3A1">🪄 FigJam - 기획 브레인스토밍</a></li>
   <li><a href="https://www.figma.com/file/dKBHWSq5IfoN2MIgb6av9L?node-id=0:1">🎨 Figma - 디자인 시안</a></li>
   <li><a href="https://docs.google.com/spreadsheets/d/1zY3U4WDCTKJvDJVJdDvLEAlL3mkHr-E2lo4x9gvQbkA/edit?usp=drivesdk">📘 유저 스토리</a></li>
