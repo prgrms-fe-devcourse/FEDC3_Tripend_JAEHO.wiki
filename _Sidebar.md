@@ -19,7 +19,7 @@
   <li><a href="https://github.com/prgrms-fe-devcourse/FEDC3_Tripend_JAEHO/wiki/git-flow">🏹 git flow</a></li>
   <li><a href="https://github.com/prgrms-fe-devcourse/FEDC3_Tripend_JAEHO/wiki/git-rebase">🏁 git rebase</a></li>
   <li><a href="https://github.com/prgrms-fe-devcourse/FEDC3_Tripend_JAEHO/wiki/%EB%B0%B0%ED%8F%AC">📡 배포</a></li>
-  <li><a href="#">📂 폴더 구조</a></li>
+  <li><a href="https://github.com/prgrms-fe-devcourse/FEDC3_Tripend_JAEHO/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0">📂 폴더 구조</a></li>
 </ul>
 <h2>회고</h2>
 <ul>
