@@ -43,7 +43,7 @@ closes #이슈번호 // PR 내부에 작성 시, merge가 성공적으로 진행
 ```
 git branch -D Feat/login
 ```
-8. develop 브랜치로 이동해 로컬을 최신 상태로 만들기
+9. develop 브랜치로 이동해 로컬을 최신 상태로 만들기
 ```
 git switch develop
 git pull
